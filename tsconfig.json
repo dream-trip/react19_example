@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    // ✅ 加回这两个，用于 VSCode 提示
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+
+    // ✅ 临时忽略弃用警告
+    "ignoreDeprecations": "6.0",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "forceConsistentCasingInFileNames": true,
+    "lib": ["DOM", "ES2020"],
+    "jsx": "react-jsx",
+    "target": "ES2020",
+    "noEmit": true,
+    "skipLibCheck": true,
+    "useDefineForClassFields": true,
+
+    "esModuleInterop": true,//兼容commonjs模块
+    "allowSyntheticDefaultImports": true,//允许从没有默认导出的模块中默认导入
+    "isolatedModules": true,//每个文件作为单独的模块进行编译
+    "noFallthroughCasesInSwitch": true,//防止switch语句贯穿
+    "noImplicitReturns": true,//函数必须有返回值
+
+    /* modules */
+    "module": "ESNext",
+    "moduleDetection": "force",
+    "moduleResolution": "bundler",
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noUncheckedSideEffectImports": true,
+
+    /* type checking */
+    "strict": true,
+    "noUnusedLocals": true,//禁止未使用的本地变量
+    "noUnusedParameters": true//禁止未使用的参数/
+  },
+  "include": ["src","types"],
+  "exclude": ["node_modules", "dist", "build"]
+}
