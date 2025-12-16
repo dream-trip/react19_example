@@ -6,10 +6,12 @@ const Home = lazy(()=>import('@/pages/Home'));
 const NotFoundLazy = lazy(()=>import('@/pages/NotFound'));
 const FoodCategory = lazy(()=>import('@/components/FoodCategory'));
 const PowerManage = lazy(()=>import('@/components/PowerManage'));
+const FlowDrag = lazy(()=>import('@/pages/FlowDrag'));
+
 export const routes = [
   {
     path: '/',
-    element: <Navigate to="/login" replace />
+    element: <Navigate to="/flow" replace />
   },
   {
     path: '/home',
@@ -44,6 +46,10 @@ export const routes = [
   {
     path: '/login',
     element: <Login />
+  },
+  {
+    path: '/flow',
+    element: <FlowDrag/>
   },
   {
     path: '*',
