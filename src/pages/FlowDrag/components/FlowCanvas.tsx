@@ -3,7 +3,8 @@ import {
   Background,
   addEdge,
   applyNodeChanges,
-  applyEdgeChanges
+  applyEdgeChanges,
+  Controls
 } from 'reactflow'
 import type {
   Node,
@@ -87,6 +88,7 @@ export default function FlowCanvas() {
         fitView
       >
         <Background />
+        <Controls />
       </ReactFlow>
     </div>
   )

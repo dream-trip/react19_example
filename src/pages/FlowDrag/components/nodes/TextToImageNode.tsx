@@ -8,6 +8,9 @@ import DelUrl from './delete.svg';
 import ConchUrl from './conch.svg';
 
 export default function TextToImageNode(_: NodeProps) {
+  const handleChange = (value:string) => {
+    console.log('Value changed:', value);
+  };
   return (
     <div className="w-[360px] rounded-xl border-2  border-blue-400 bg-white shadow">
       <div className="flex items-center justify-between border-b border-blue-400">
@@ -34,14 +37,17 @@ export default function TextToImageNode(_: NodeProps) {
         <div className="text-xs h-4 font-bold mt-2">
           Aspect Ratio
         </div>
-        <Select
-          className="w-full"
-          defaultValue="16:9"
-          options={[
-            { label: '1:1', value: '1:1' },
-            { label: '16:9', value: '16:9' }
-          ]}
-        />
+        <div className="nodrag nopan">
+          <Select
+            onChange={handleChange}
+            className="w-full"
+            defaultValue="16:9"
+            options={[
+              { label: '1:1', value: '1:1' },
+              { label: '16:9', value: '16:9' }
+            ]}
+          />
+        </div>
         <div className="text-xs h-4 mt-2 font-bold">Choose AI Model(s)*</div>
         <div className="flex flex-wrap items-center min-h-[60] border border-gray-200 rounded-md p-2">
           <button className="text-nowrap bg-gray-600 text-white px-3 py-2 rounded-2xl">+ Add models</button>
